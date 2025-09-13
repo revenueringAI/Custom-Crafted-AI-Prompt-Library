@@ -1,6 +1,36 @@
 # 500 Business Acceleration Prompts
 ## Your Complete Guide to Moving Faster as a Business Owner
 
+--
+
+## How to Use These Prompts
+
+### Getting Started
+- Choose prompts that address your most pressing business needs
+- Customize each prompt with your specific industry, audience, and goals
+- Use multiple prompts together to create comprehensive strategies
+- Start with quick wins before tackling larger strategic initiatives
+
+### Customization Tips
+- Replace bracketed placeholders with your specific information
+- Adapt the tone and complexity to match your business style
+- Combine prompts from different categories for holistic solutions
+- Use these as starting points and build upon the responses
+
+### Implementation Strategy
+- Prioritize prompts based on potential impact and ease of implementation
+- Create timelines for implementing prompt responses
+- Track results and iterate based on performance
+- Share relevant prompts with team members for consistent execution
+
+### Maximizing Value
+- Use prompts regularly to maintain momentum and consistency
+- Document successful adaptations for future reference
+- Create your own variations based on what works best
+- Build these into your regular business planning and review processes
+
+---
+
 ---
 
 ## Table of Contents
@@ -664,34 +694,6 @@
 498. Write continuous improvement and optimization procedures
 499. Develop scale and expansion procedures for successful initiatives
 500. Create legacy and long-term sustainability planning procedures
-
----
-
-## How to Use These Prompts
-
-### Getting Started
-- Choose prompts that address your most pressing business needs
-- Customize each prompt with your specific industry, audience, and goals
-- Use multiple prompts together to create comprehensive strategies
-- Start with quick wins before tackling larger strategic initiatives
-
-### Customization Tips
-- Replace bracketed placeholders with your specific information
-- Adapt the tone and complexity to match your business style
-- Combine prompts from different categories for holistic solutions
-- Use these as starting points and build upon the responses
-
-### Implementation Strategy
-- Prioritize prompts based on potential impact and ease of implementation
-- Create timelines for implementing prompt responses
-- Track results and iterate based on performance
-- Share relevant prompts with team members for consistent execution
-
-### Maximizing Value
-- Use prompts regularly to maintain momentum and consistency
-- Document successful adaptations for future reference
-- Create your own variations based on what works best
-- Build these into your regular business planning and review processes
 
 ---
 
